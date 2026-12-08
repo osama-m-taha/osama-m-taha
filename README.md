@@ -1,105 +1,100 @@
-# OSAMA M. TAHA
+# Eng. Osama M. Taha
 
-**Computer Science and Engineering**  
-[Egypt-Japan University of Science and Technology (E-JUST)](https://www.ejust.edu.eg/)
+**Computer Science & Engineering · Egypt-Japan University of Science and Technology (E-JUST)**
+
+I build full-stack systems the way they should be built: requirements first, contracts explicit, every change tested, and nothing merged that I can't trace back to an acceptance criterion. My focus is the platform layer: identity, access control, CI/CD and containerisation, with enough product care to make the result usable.
+
+```yaml
+role:        Software engineer (full-stack, platform & security basics)
+strengths:   [architecture, authentication & RBAC, CI/CD, i18n/RTL, testing]
+approach:    requirement IDs -> acceptance criteria -> vertical slice -> tests -> merge
+ai_usage:    exploration, drafts, test scaffolding; human review on security & merges
+languages:   [Python, TypeScript, SQL]
+```
 
 ---
 
-## About
+## Engineering focus
 
-I am studying **Computer Science and Engineering** at **E-JUST**, with a strong interest in **software engineering practice**: building full-stack systems end to end, keeping requirements traceable, and shipping work that is testable and maintainable—not just “demo-ready.”
-
-On team projects I gravitate toward **architecture, auth, and platform work** (identity, RBAC, CI, Docker) while also caring about **product polish**—routing, admin flows, bilingual UI, and real-world edge cases (Unicode passwords, bulk imports, repeatable scheduling).
-
-I use AI-assisted development thoughtfully: for exploration, implementation drafts, and tests, with **human review** on security, acceptance criteria, and what actually gets merged.
-
----
-
-## Education & affiliation
-
-| | |
+| Area | What I do |
 |---|---|
-| **Institution** | Egypt-Japan University of Science and Technology (E-JUST) |
-| **Department** | Computer Science and Engineering |
-| **Focus** | Software engineering, full-stack web systems |
+| **Vertical slicing** | Own a feature end to end: database, API, UI and tests |
+| **Authentication & access control** | JWT, role-based access control, password policy, token invalidation |
+| **Internationalisation** | English / Arabic (RTL) / German, extensible locale setup, locale-aware dates and numerals |
+| **DevOps & quality** | GitHub Actions, Docker Compose, a pytest test pyramid, Playwright E2E |
+| **Practical UX** | Admin guards, bulk actions, spreadsheet import (XLSX/XLS and common formats) |
 
 ---
 
-## What I work on
+## Featured project: Staff Scheduling & Shift Management System (SSSMS)
 
-- **Vertical slicing** — owning features across DB → API → UI → tests
-- **Secure authentication** — JWT, RBAC, password policies, token invalidation
-- **Internationalization** — English/Arabic (RTL), extensible locale setup, Arabic numerals in UI, German locale support
-- **DevOps & quality** — GitHub Actions, Docker Compose, pytest pyramid, Playwright E2E
-- **Accessible, practical UX** — admin guards, bulk actions, spreadsheet import (XLSX/XLS and common formats)
+A full-stack workforce scheduling platform built for **CSE323, Software Engineering** (May 2026), developed by a three-person team.
 
----
+```mermaid
+flowchart LR
+    UI["React + TypeScript<br/>Vite · react-i18next (EN/AR/DE)"]
+    API["FastAPI<br/>Pydantic contracts · OpenAPI"]
+    SVC["Service layer<br/>JWT · RBAC · business rules"]
+    REPO["Repositories<br/>SQLAlchemy"]
+    DB[("PostgreSQL<br/>Alembic migrations")]
+    UI -->|REST| API --> SVC --> REPO --> DB
+```
 
-## Featured project
+**Capabilities**
+- Shifts, assignments, availability, attendance and shift swaps
+- Roster and payroll reports, backed by an immutable audit log
+- Recurring shifts with series grouping, bulk staff assignment and manager bulk upload
+- Role-based routing, light/dark themes, RTL support
 
-### Staff Scheduling & Shift Management System (SSSMS)
+**Engineering practices**
+- **Layered architecture:** repositories and services, with ORM models never exposed at the API boundary (information hiding)
+- **Testing:** 70/20/10 pyramid of unit, integration and Playwright E2E tests
+- **CI:** GitHub Actions runs linting and the full non-E2E suite, so the pipeline reflects the real state of the repo
+- **Traceability:** requirement IDs (FR / HR / AU) mapped from specification through to tests
+- **Delivery:** vertical slicing across the team, small reviewable changes
 
-Full-stack staff scheduling platform built for **CSE323 — Software Engineering** (May 2026).
+**My ownership:** authentication, users, JWT/RBAC, account and user-admin UI, Docker/CI/health infrastructure, and cross-cutting work on i18n, routing and integration polish.
 
-**Highlights**
-- FastAPI + PostgreSQL backend with Alembic migrations, layered architecture (repositories/services), and Pydantic API contracts
-- React + TypeScript frontend (Vite), role-based routing, light/dark themes
-- Shifts, assignments, availability, attendance, shift swaps, roster/payroll reports, immutable audit log
-- Recurring shifts with series grouping, bulk staff assignment, and manager bulk upload
-- **react-i18next** localization (EN / AR / DE), RTL support, locale-aware dates
-- Testing: unit, integration, and Playwright login E2E; CI with linting and broader non-E2E test runs
-
-**Practices**
-- Vertical slicing across a 3-person team
-- Information hiding (ORM models never exposed at API boundary)
-- 70/20/10 testing pyramid and requirement traceability (FR/HR/AU IDs)
-
-*Repository:* Staff Scheduling & Shift Management System (private/course repo — add your link here)
-
-**Typical ownership on this project:** Auth, users, JWT/RBAC, account & user-admin UI, Docker/CI/health infra, and cross-cutting improvements (i18n, routing, CI honesty, integration polish).
+<!-- Repository: add the link here if the repo is public. -->
 
 ---
 
-## Skills & tools
+## Tech stack
 
-**Languages:** Python, TypeScript, SQL  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 
-**Backend:** FastAPI, Pydantic, SQLAlchemy, Alembic, bcrypt/JWT, PostgreSQL  
-
-**Frontend:** React, Vite, React Router, react-i18next, Tailwind CSS, Axios  
-
-**Testing & automation:** pytest, Playwright, GitHub Actions, coverage/ruff  
-
-**Other:** Docker Compose, Git, OpenAPI, spec-driven development (Gherkin/traceability)
+| Layer | Tools |
+|---|---|
+| **Languages** | Python, TypeScript, SQL |
+| **Backend** | FastAPI, Pydantic, SQLAlchemy, Alembic, bcrypt, JWT, PostgreSQL |
+| **Frontend** | React, Vite, React Router, react-i18next, Tailwind CSS, Axios |
+| **Testing & automation** | pytest, Playwright, GitHub Actions, coverage, ruff |
+| **Tooling** | Docker Compose, Git, OpenAPI, spec-driven development (Gherkin, traceability) |
 
 ---
+
+## How I work
+
+1. **Start from requirements:** every task has an ID and measurable acceptance criteria, not "fix auth".
+2. **Verify before calling it done:** run the tests and the build first.
+3. **Prefer integration polish and honest CI** over large rewrites.
+4. **Document decisions:** traceability matrices, validation reports and AI-usage logs where required.
+5. **Review AI output like any other code,** with extra scrutiny on security and acceptance criteria.
 
 ## Interests
 
-- Software engineering process (design → implementation → validation)
-- API design and layered backend architecture
-- Security basics done right (auth, RBAC, password handling)
-- Multilingual and RTL-first web applications
-- Developer experience: CI that matches the repo, clear docs, small reviewable changes
-
----
-
-## How I like to work
-
-- Start from **requirements IDs** and measurable acceptance criteria, not vague “fix auth” tasks
-- Prefer **integration polish** and honest CI over large rewrites
-- Iterate with **tests and builds** before calling a slice done
-- Document decisions (traceability matrices, validation reports, AI usage logs where required)
+Software engineering process (design, implementation, validation) · API design and layered backends · security fundamentals done right · multilingual and RTL-first web applications · developer experience: CI that matches the repo, clear docs, small reviewable changes.
 
 ---
 
 ## Contact
 
-- **Email:** *your E-JUST or personal email*
-- **GitHub:** *@your-username*
-- **LinkedIn:** *profile URL*
-- **Location:** Egypt (UTC+3)
-
----
-
-<sub>OSAMA M. TAHA · Computer Science and Engineering · E-JUST</sub>
+- **Email:** osama.taha@ejust.edu.eg
+- **LinkedIn:** [_profile URL_](https://www.linkedin.com/in/osama-m-taha/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BAfRs7Ca5T%2B2gbyJZA93I2g%3D%3D)
